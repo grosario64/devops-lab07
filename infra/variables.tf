@@ -16,7 +16,7 @@ variable "prefix" {
 variable "address_space" {
   description = "Address space of the virtual network."
   type        = string
-  default     = "10.40.0.0/16"
+  default     = "10.40.0.0/33"
 }
 
 variable "subnets" {
