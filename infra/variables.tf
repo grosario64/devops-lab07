@@ -25,5 +25,6 @@ variable "subnets" {
   default = {
     web  = 1
     data = 2
+    app  = 3
   }
 }
